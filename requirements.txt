@@ -1,0 +1,4 @@
+playwright==1.44.0
+groq==0.11.0
+schedule==1.2.2
+aiofiles==24.1.0
